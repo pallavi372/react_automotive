@@ -1,0 +1,31 @@
+.dashboard-layout {
+  display: flex;
+  min-height: calc(100vh - 60px);
+}
+
+.dashboard-sidebar {
+  width: 220px;
+  background: #020617;
+  color: white;
+  padding: 20px;
+}
+
+.dashboard-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.dashboard-sidebar li {
+  margin: 14px 0;
+  cursor: pointer;
+}
+
+.dashboard-sidebar li:hover {
+  color: #38bdf8;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 30px;
+  background: #f8fafc;
+}
